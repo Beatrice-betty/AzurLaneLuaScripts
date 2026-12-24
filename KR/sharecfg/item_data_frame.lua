@@ -14,7 +14,6 @@ pg.item_data_frame.all = {
 	108,
 	109,
 	110,
-	111,
 	201,
 	202,
 	203,
@@ -68,6 +67,7 @@ pg.item_data_frame.all = {
 	342,
 	343,
 	344,
+	345,
 	401,
 	402,
 	413,
@@ -215,15 +215,6 @@ pg.base.item_data_frame = {}
 		id = 110,
 		time_limit_type = 0,
 		desc = "8th Anniversary！ \n<color=#A7A7AA>　8주년 기념 이벤트에서 오픈 가능</color>",
-		scene = {}
-	}
-	pg.base.item_data_frame[111] = {
-		name = "九周年纪念",
-		gain_by = "",
-		time_second = 0,
-		id = 111,
-		time_limit_type = 0,
-		desc = "献给所有九年间持续奋斗在港区的指挥官们\n<color=#A7A7AA>通过参与九周年限定活动获取</color>",
 		scene = {}
 	}
 	pg.base.item_data_frame[201] = {
@@ -691,7 +682,7 @@ pg.base.item_data_frame = {}
 		time_second = 0,
 		id = 343,
 		time_limit_type = 0,
-		desc = "「희미한 빛이라도 있다면, 우리는 희망을 향해 자라날 수 있어.」",
+		desc = "「희미한 빛이라도 있다면, 우리는 희망을 향해 자라날 수 있어.」\n<color=#A7A7AA>「유영 미성」 이벤트 참가</color>",
 		scene = {}
 	}
 	pg.base.item_data_frame[344] = {
@@ -700,7 +691,16 @@ pg.base.item_data_frame = {}
 		time_second = 0,
 		id = 344,
 		time_limit_type = 0,
-		desc = "「격리는 끝이 아니야. 언젠가 분명 우리는 서로를 이해할 수 있을 거야.」",
+		desc = "「격리는 끝이 아니야. 언젠가 분명 우리는 서로를 이해할 수 있을 거야.」\n<color=#A7A7AA>「이상한 일상 진행 중」 이벤트 참가</color>",
+		scene = {}
+	}
+	pg.base.item_data_frame[345] = {
+		name = "정복자의 증빙",
+		gain_by = "나의 주인공에게",
+		time_second = 0,
+		id = 345,
+		time_limit_type = 0,
+		desc = "추후 진행 예정인 이벤트에서 획득 가능",
 		scene = {}
 	}
 	pg.base.item_data_frame[401] = {
